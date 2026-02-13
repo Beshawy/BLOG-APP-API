@@ -1,0 +1,13 @@
+{
+  "name": "blog_app_backend-main",
+  "version": "1.0.0",
+  "main": "Blog_App_backend-main/app.js",
+  "scripts": {
+    "dev": "nodemon Blog_App_backend-main/app.js",
+    "start": "node Blog_App_backend-main/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
